@@ -1,16 +1,18 @@
-{
-  "latest_version": "1.0.2",
-  "versionCode": 3,
-  "apk_url": "https://github.com/kawsirislam/kawsirislam.github.io/releases/download/v1.0.2/bondhu.ai.apk",
-  "release_notes": "Bondhu AI Version 1.0.2 - Latest Official Update",
-  "sha256": "478d9e645cb0e40c6f174ef84b107e16f57ff083791a17480265a4b251482c51",
 
-  "latestVersion": "1.0.2",
-  "versionName": "1.0.2",
-  "version_name": "1.0.2",
-  "version_code": 3,
-  "apkUrl": "https://github.com/kawsirislam/kawsirislam.github.io/releases/download/v1.0.2/bondhu.ai.apk",
-  "download_url": "https://github.com/kawsirislam/kawsirislam.github.io/releases/download/v1.0.2/bondhu.ai.apk",
-  "releaseNotes": "Bondhu AI Version 1.0.2 - Latest Official Update",
-  "release_notes_bn": "Bondhu AI-এর নতুন সংস্করণ 1.0.2"
+{
+  "latest_version": "1.0.3",
+  "versionCode": 4,
+  "apk_url": "https://github.com/kawsirislam/kawsirislam.github.io/releases/download/v1.0.3/bondhu-ai-v1.0.3.apk",
+  "release_notes": "Bondhu AI Version 1.0.3 - Official Update",
+  "sha256": "bbbf64c78cf80393d3d00a068517cf0ec26a12a6e768cfb910d295f680328544",
+  "signing_sha256": "96d8fef86ec4a57a2580949640efe465f8b63ea349c291eb415da55e548932f5",
+
+  "latestVersion": "1.0.3",
+  "versionName": "1.0.3",
+  "version_name": "1.0.3",
+  "version_code": 4,
+  "apkUrl": "https://github.com/kawsirislam/kawsirislam.github.io/releases/download/v1.0.3/bondhu-ai-v1.0.3.apk",
+  "download_url": "https://github.com/kawsirislam/kawsirislam.github.io/releases/download/v1.0.3/bondhu-ai-v1.0.3.apk",
+  "releaseNotes": "Bondhu AI Version 1.0.3 - Official Update",
+  "release_notes_bn": "Bondhu AI-এর নতুন সংস্করণ 1.0.3"
 }
